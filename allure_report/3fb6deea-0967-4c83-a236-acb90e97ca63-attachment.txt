@@ -1,0 +1,1 @@
+{'email': 'hkfvauatnn@fujkh.com', 'password': 'YX1oigMw', 'name': 'nBVuhfGqNy', 'accessToken': 'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4YzFiNTAwOWVkMjgwMDAxYjY5NWU4NCIsImlhdCI6MTc1NzUyNTI0OCwiZXhwIjoxNzU3NTI2NDQ4fQ.IdTbmAAgEAM2fOs34nyyKJKX1PUXIytvcUGYHe3okLA'}
